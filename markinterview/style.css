@@ -1,0 +1,204 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Fjalla+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+*
+{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.first-page
+{
+  width:100%;
+}
+.first-page .navbar
+{
+  padding: 20px;
+  font-family: "Poppins", sans-serif;
+  display: flex;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+}
+.first-page .navbar .logo
+{
+  display: flex;
+  align-items: center;
+  padding: 0px 40px;
+}
+.first-page .navbar .logo img  
+{
+  height: 40px;
+  width: 400px;
+}
+.first-page .navbar .menu
+{
+  width: 100%;
+  /*margin-left: 10%;*/
+  list-style-type: none;
+  width: 40%;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  position: sticky;
+  top: 0;
+  margin-right: 60px;
+  gap: 20px;
+}
+.first-page .navbar .menu li 
+{
+  display: flex;
+}
+.first-page .navbar .menu li a 
+{
+  text-decoration: none;
+  display: flex;
+  color: black;
+}
+.first-page .navbar .menu .btn1 button
+{
+  height: 40px;
+  width: 70px;
+  border-radius: 20px;
+  border: none;
+}
+.first-page .navbar .menu .btn2 button
+{
+  height: 40px;
+  width: 100px;
+  border-radius: 20px;
+  border: none;
+  background-color: #A9BE66;
+  color: white;
+  font-weight: bold;
+}
+.first-page .navbar .icon
+{
+  display: none;
+}
+@media(max-width:991px)
+
+{
+  .first-page .navbar
+  {
+    display: flex;
+    justify-content: space-between;
+  }
+  .first-page .navbar #reso,#cont,button
+  {
+    display: flex;
+    display: none;
+  }
+  .first-page .navbar .menu .icon i
+  {
+    display: block;
+    align-items:center;
+    margin-right: 20%;
+  }
+}
+
+.second-page
+{
+  height: 140vh;
+  width: 100%;
+}
+.second-page h1
+{
+  text-align: center;
+  padding: 50px 0px;
+  font-family: "DM Sans", sans-serif;
+  font-size: 50px;
+}
+.second-page .small p
+{
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 18px;
+  font-family: "DM Sans", sans-serif;
+}
+.second-page .btn button
+{
+  height: 50px;
+  width: 120px;
+  border-radius: 30px;
+  border: none;
+  background-color: #A9BE66;
+  color: white;
+  font-weight: bold;
+  margin-left: 45%;
+}
+.second-page .photo 
+{
+  display: flex;
+  padding: 40px 250px;
+  position: relative;
+}
+.second-page .photo .pic1
+{
+  padding: 100px 0px;
+  position: absolute;
+}
+.second-page .photo .pic2
+{
+  padding: 10px 300px;
+  position: absolute;
+}
+.second-page .photo .pic1 img 
+{
+  height: 450px;
+  width: 650px;
+  margin-left: 30px;
+}
+.second-page .photo .pic2 img 
+{
+  height: 450px;
+  width: 650px;
+}
+.third-page
+{
+  height: 100vh;
+  width: 100%;
+}
+.third-page h1
+{
+  text-align: center;
+  font-family: "DM Sans", sans-serif;
+  padding: 40px 0px;
+  font-size: 40px;
+}
+.third-page .small p 
+{
+  text-align: center;
+  font-size: 20px;
+  font-family: "DM Sans", sans-serif;
+  color: #4B496A;
+}
+.third-page .card
+{
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  padding: 50px 0px;
+}
+.third-page .card1 
+{
+  height: 500px;
+  width: 400px;
+  border: 1px solid;
+  border-radius: 20px;
+}
+
+.third-page .card2
+{
+  height: 500px;
+  width: 400px;
+  border: 1px solid;
+  border-radius: 20px;
+}
+.third-page .card3 
+{
+  height: 500px;
+  width: 400px;
+  border: 1px solid;
+  border-radius: 20px;
+}
